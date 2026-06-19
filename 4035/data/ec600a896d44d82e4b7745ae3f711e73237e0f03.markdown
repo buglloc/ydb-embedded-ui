@@ -1,0 +1,252 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e8]:
+      - img [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - generic [ref=e18]:
+        - button [ref=e19] [cursor=pointer]:
+          - img [ref=e22]:
+            - img [ref=e23]
+        - button [ref=e25] [cursor=pointer]:
+          - img [ref=e28]:
+            - img [ref=e29]
+        - button [ref=e31] [cursor=pointer]:
+          - img [ref=e34]:
+            - img [ref=e35]
+      - button [ref=e37] [cursor=pointer]:
+        - img [ref=e38]:
+          - img [ref=e39]
+    - generic [ref=e42]:
+      - banner [ref=e43]:
+        - list [ref=e44]:
+          - listitem [ref=e45]:
+            - link [ref=e46] [cursor=pointer]:
+              - link [ref=e47]:
+                - /url: /cluster
+                - generic [ref=e48]:
+                  - img [ref=e49]
+                  - text: Cluster
+            - generic [ref=e51]: /
+          - listitem [ref=e52]:
+            - link [disabled] [ref=e53]:
+              - generic [ref=e55]:
+                - img [ref=e56]
+                - text: local
+        - generic [ref=e58]:
+          - button [ref=e59] [cursor=pointer]:
+            - img [ref=e62]:
+              - img [ref=e63]
+            - generic [ref=e65]: Connect
+          - link [ref=e66] [cursor=pointer]:
+            - /url: http://localhost:8765/internal
+            - img [ref=e69]:
+              - img [ref=e70]
+            - generic [ref=e72]: Developer UI
+      - main [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e81]: Navigation
+                - generic [ref=e85]:
+                  - generic [ref=e88] [cursor=pointer]:
+                    - button [ref=e89]
+                    - generic [ref=e91]:
+                      - img [ref=e93]
+                      - generic [ref=e95]: /local
+                  - generic [ref=e98] [cursor=pointer]:
+                    - button [ref=e99]
+                    - generic [ref=e101]:
+                      - img [ref=e103]
+                      - generic [ref=e105]: .metadata
+                  - generic [ref=e108] [cursor=pointer]:
+                    - button [ref=e109]
+                    - generic [ref=e111]:
+                      - img [ref=e113]
+                      - generic [ref=e115]: .sys
+                  - generic [ref=e120] [cursor=pointer]:
+                    - img [ref=e122]
+                    - generic [ref=e124]: .sys_health
+                  - generic [ref=e129] [cursor=pointer]:
+                    - img [ref=e131]
+                    - generic [ref=e133]: a_test_table_1781883305696
+                  - generic [ref=e138] [cursor=pointer]:
+                    - img [ref=e140]
+                    - generic [ref=e142]: a_test_table_1781883320995
+                  - generic [ref=e147] [cursor=pointer]:
+                    - img [ref=e149]
+                    - generic [ref=e151]: a_test_table_1781883337613
+                  - generic [ref=e156] [cursor=pointer]:
+                    - img [ref=e158]
+                    - generic [ref=e160]: a_test_table_1781883347601
+                  - generic [ref=e165] [cursor=pointer]:
+                    - img [ref=e167]
+                    - generic [ref=e169]: my_row_table
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - generic [ref=e173]:
+                    - generic [ref=e174]:
+                      - generic [ref=e175]: domain
+                      - generic [ref=e176]: /local
+                    - generic [ref=e177]:
+                      - button [ref=e178] [cursor=pointer]:
+                        - generic:
+                          - generic:
+                            - img:
+                              - img
+                      - button [ref=e179] [cursor=pointer]:
+                        - img [ref=e182]:
+                          - img [ref=e183]
+                  - tablist [ref=e187]:
+                    - tab [selected] [ref=e188] [cursor=pointer]:
+                      - link [ref=e191]:
+                        - /url: /database?diagnosticsTab=overview&schema=%2Flocal&database=%2Flocal&databasePage=query&summaryTab=overview
+                        - text: Overview
+                - generic [ref=e192]:
+                  - generic [ref=e193]: Directory
+                  - generic [ref=e194]:
+                    - generic [ref=e195]:
+                      - term [ref=e196]:
+                        - generic [ref=e197]: Type
+                      - definition [ref=e199]:
+                        - generic [ref=e200]: Domain
+                    - generic [ref=e201]:
+                      - term [ref=e202]:
+                        - generic [ref=e203]: Id
+                      - definition [ref=e205]:
+                        - generic [ref=e206]: "1"
+                    - generic [ref=e207]:
+                      - term [ref=e208]:
+                        - generic [ref=e209]: Version
+                      - definition [ref=e211]:
+                        - generic [ref=e212]: "63"
+                    - generic [ref=e213]:
+                      - term [ref=e214]:
+                        - generic [ref=e215]: Created
+                      - definition [ref=e217]:
+                        - generic [ref=e218]: 2026-06-19 15:30
+            - generic [ref=e219]:
+              - button [ref=e220] [cursor=pointer]:
+                - img [ref=e223]:
+                  - img [ref=e224]
+              - button [ref=e226] [cursor=pointer]:
+                - img [ref=e229]:
+                  - img [ref=e230]
+          - generic [ref=e234]:
+            - radiogroup [ref=e236]:
+              - generic [ref=e237]:
+                - radio [checked] [ref=e238]
+                - generic [ref=e240]:
+                  - img [ref=e241]:
+                    - img [ref=e242]
+                  - generic [ref=e244]: Query
+              - generic [ref=e245] [cursor=pointer]:
+                - radio [ref=e246]
+                - generic [ref=e248]:
+                  - img [ref=e249]:
+                    - img [ref=e250]
+                  - generic [ref=e254]: Diagnostics
+            - generic [ref=e255]:
+              - tablist [ref=e257]:
+                - tab [selected] [ref=e258] [cursor=pointer]:
+                  - link [ref=e261]:
+                    - /url: /database?diagnosticsTab=overview&schema=%2Flocal&database=%2Flocal&databasePage=query&queryTab=newQuery
+                    - text: Editor
+                - tab [ref=e262] [cursor=pointer]:
+                  - link [ref=e265]:
+                    - /url: /database?diagnosticsTab=overview&schema=%2Flocal&database=%2Flocal&databasePage=query&queryTab=history
+                    - text: History
+                - tab [ref=e266] [cursor=pointer]:
+                  - link [ref=e269]:
+                    - /url: /database?diagnosticsTab=overview&schema=%2Flocal&database=%2Flocal&databasePage=query&queryTab=saved
+                    - text: Saved
+              - generic [ref=e273]:
+                - code [ref=e277]:
+                  - generic [ref=e278]:
+                    - generic [ref=e283]: "1"
+                    - textbox [ref=e290]
+                - generic [ref=e291]:
+                  - generic [ref=e292]:
+                    - button [disabled]:
+                      - generic:
+                        - generic:
+                          - img:
+                            - img
+                      - generic: Run
+                    - button [disabled]:
+                      - generic:
+                        - generic:
+                          - img:
+                            - img
+                      - generic: Explain
+                    - button [ref=e293] [cursor=pointer]:
+                      - img [ref=e296]:
+                        - img [ref=e297]
+                  - generic [ref=e299]:
+                    - button [ref=e301] [cursor=pointer]:
+                      - img [ref=e304]
+                      - generic [ref=e306]: New query
+                    - button [ref=e307] [cursor=pointer]:
+                      - generic [ref=e308]: Save query
+  - generic [ref=e312]:
+    - button [ref=e313]
+    - button "Close" [ref=e314]
+    - dialog [ref=e315]:
+      - generic [ref=e317]:
+        - generic [ref=e318]:
+          - heading "Settings" [level=3] [ref=e320]
+          - textbox "Search" [active] [ref=e324]:
+            - /placeholder: Search settings
+          - generic [ref=e325]:
+            - generic [ref=e326] [cursor=pointer]:
+              - img [ref=e327]:
+                - img [ref=e328]
+              - generic [ref=e330]: General
+            - generic [ref=e331] [cursor=pointer]:
+              - img [ref=e332]:
+                - img [ref=e333]
+              - generic [ref=e335]: Editor
+            - generic [ref=e336] [cursor=pointer]:
+              - img [ref=e337]:
+                - img [ref=e338]
+              - generic [ref=e340]: Experiments
+            - generic [ref=e341] [cursor=pointer]:
+              - img [ref=e342]:
+                - img [ref=e343]
+              - generic [ref=e345]: About
+        - generic [ref=e346]:
+          - heading "Experiments" [level=3] [ref=e348]
+          - generic [ref=e350]:
+            - generic [ref=e352]:
+              - generic [ref=e353]: Enable network table
+              - switch "Enable network table" [checked] [ref=e357] [cursor=pointer]
+            - generic [ref=e360]:
+              - generic [ref=e361]: Execution plan
+              - generic [ref=e362]:
+                - switch "Execution plan" [ref=e365] [cursor=pointer]
+                - generic [ref=e367]: Show "Execution plan" button in query result widow. Opens svg with execution plan in a new window.
+            - generic [ref=e369]:
+              - generic [ref=e370]: Query Streaming
+              - generic [ref=e371]:
+                - switch "Query Streaming" [ref=e374] [cursor=pointer]
+                - generic [ref=e376]: Use streaming api for query results.
+            - generic [ref=e378]:
+              - generic [ref=e379]: Show network utilization
+              - switch "Show network utilization" [checked] [ref=e383] [cursor=pointer]
+            - generic [ref=e386]:
+              - generic [ref=e387]: Blob storage capacity metrics
+              - switch "Blob storage capacity metrics" [checked] [ref=e391] [cursor=pointer]
+            - generic [ref=e394]:
+              - generic [ref=e395]: New database navigation
+              - generic [ref=e396]:
+                - switch "New database navigation" [ref=e399] [cursor=pointer]
+                - generic [ref=e401]: Puts navigation buttons in the left panel and spreads database tabs between database and diagnostics pages.
+            - generic [ref=e403]:
+              - generic [ref=e404]: Detailed storage view
+              - switch "Detailed storage view" [ref=e408] [cursor=pointer]
+    - button "Close" [ref=e410]
+    - button [ref=e411]
+```
